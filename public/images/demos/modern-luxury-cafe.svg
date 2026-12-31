@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#140F0D"/>
+  <circle cx="900" cy="180" r="280" fill="#D4AF37" fill-opacity="0.14"/>
+  <circle cx="260" cy="580" r="240" fill="#8B5A2B" fill-opacity="0.18"/>
+  <rect x="80" y="80" width="1040" height="590" rx="24" fill="#1C1512" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="140" y="180" fill="#D4AF37" font-family="Georgia, serif" font-size="22" letter-spacing="6">MAISON VELOURS</text>
+  <rect x="140" y="230" width="460" height="44" rx="8" fill="#F5E6C8" fill-opacity="0.9"/>
+  <rect x="140" y="294" width="380" height="18" rx="9" fill="#C4B5A0" fill-opacity="0.45"/>
+  <rect x="140" y="360" width="180" height="48" rx="24" fill="#D4AF37"/>
+  <rect x="680" y="150" width="360" height="440" rx="20" fill="#261D18" stroke="#D4AF37" stroke-opacity="0.25"/>
+  <circle cx="860" cy="320" r="95" fill="#D4AF37" fill-opacity="0.18" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M815 320 C815 290, 905 290, 905 320 C905 365, 815 365, 815 320Z" fill="#D4AF37" fill-opacity="0.5"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#11111A"/>
+  <circle cx="200" cy="145" r="64" fill="url(#pgrad)" fill-opacity="0.85"/>
+  <path d="M88 340C88 278.144 138.144 228 200 228C261.856 228 312 278.144 312 340V360H88V340Z" fill="url(#pgrad)" fill-opacity="0.65"/>
+  <defs>
+    <linearGradient id="pgrad" x1="88" y1="80" x2="312" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+</svg>
